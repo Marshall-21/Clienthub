@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial scale=1.0">
     <title>Clienthub</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -31,8 +31,10 @@
             <a href="#settings">Settings</a>
          </li>
      </ul>
+    </nav>
     </aside>
-
+    
+    <!-- Main Content -->
     <main class="main-content">
 
         <header class="main-header">
@@ -46,18 +48,19 @@
                 <h3>Total Clients</h3>
                 <p>150</p>
             </div>
-
+            
             <div class="stat-card">
                 <h3>Active Clients</h3>
                 <p>25</p>
             </div>
+
         </section>
 
-        <section class="client management">
-            <div>
+        <section class="client-management">
+            <header class="client-management-header">
             <h2>Client Management</h2>
             <p>Here you can manage your clients.</p>
-            </div>
+            </header>
 
             <div class="toolbar">
                 <div class="search-container">
@@ -68,27 +71,32 @@
                     </button>
             </div>
 
-            <div class="client-records">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Name</th>
-                            <th>Email</th>
-                            <th>Phone</th>
-                            <th>Actions</th>
-                        </tr>
-                    </thead>
+            <div class="add-client-form" id="addClientForm">
+                <h3>Add New Client</h3>
+                <form id="clientForm">
+                    <div class="form-group">
+                    <label for="client-name">Name:</label>
+                    <input type="text" id="client-name" name="client-name" placeholder="Enter client's full name" required>
+                    </div>
 
-                    <tbody>
-                        <tr>
-                            <td>John Doe</td>
-                            <td>
-
-
-                
-
-
+                    <div class="form-group">
+                    <label for="client-email">Email:</label>
+                    <input type="email" id="client-email" name="client-email" placeholder="Enter client's email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                    <label for="client-phone">Phone:</label>
+                    <input type="tel" id="client-phone" name="client-phone" placeholder="Enter client's phone number" required>
+                    </div>
+                    
+                    <div class="form-actions">
+                    <button type="submit">Save Client</button>
+                    <button type="button" id="cancelForm">Cancel</button>
+                    </div>
+                </form>
             </div>
+
+            
 
 
 
